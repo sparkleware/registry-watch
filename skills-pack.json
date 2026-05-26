@@ -1,0 +1,18 @@
+{
+  "name": "Sparkleware Registry Watch",
+  "version": "0.1.0",
+  "description": "Daily digest of new packs added to the Sparkleware registry — discover community skills without manually browsing.",
+  "author": "sparkleware",
+  "license": "MIT",
+  "homepage": "https://github.com/sparkleware/registry-watch",
+  "skills": [
+    {
+      "slug": "new-packs-digest",
+      "path": "skills/new-packs-digest",
+      "description": "Fetches the Sparkleware registry and prints any packs added since the last run.",
+      "category": "meta",
+      "schedule": "0 12 * * *",
+      "default_enabled": true
+    }
+  ]
+}
